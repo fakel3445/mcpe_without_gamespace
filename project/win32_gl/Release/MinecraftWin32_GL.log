@@ -1,0 +1,85 @@
+﻿Build started 30.11.2026 3:37:16.
+     1>Project "C:\Users\Юра\Downloads\source_code0.6.2\project\win32_gl\MinecraftWin32_GL.vcxproj" on node 3 (Build target(s)).
+     1>ClCompile:
+         c:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\CL.exe /c /Zi /nologo /W3 /WX- /MP /O2 /Oy- /D WIN32 /D _CRT_SECURE_NO_WARNINGS /D NDEBUG /D _CONSOLE /Gm- /EHsc /MD /GS /fp:precise /Zc:wchar_t /Zc:forScope /Fo"Release\\" /Fd"Release\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt ..\..\src\AppPlatform_win32.cpp ..\..\src\client\gamemode\CreativeMode.cpp ..\..\src\client\gamemode\GameMode.cpp ..\..\src\client\gui\components\Button.cpp ..\..\src\client\gui\components\ImageButton.cpp ..\..\src\client\gui\components\LargeImageButton.cpp ..\..\src\client\gui\components\RolledSelectionListH.cpp ..\..\src\client\gui\components\RolledSelectionListV.cpp ..\..\src\client\gui\components\ScrolledSelectionList.cpp ..\..\src\client\gui\components\SmallButton.cpp ..\..\src\client\gui\Font.cpp ..\..\src\client\gui\Gui.cpp ..\..\src\client\gui\GuiComponent.cpp ..\..\src\client\gui\Screen.cpp ..\..\src\client\gui\screens\ChatScreen.cpp ..\..\src\client\gui\screens\ConfirmScreen.cpp ..\..\src\client\gui\screens\DeathScreen.cpp ..\..\src\client\gui\screens\IngameBlockSelectionScreen.cpp ..\..\src\client\gui\screens\JoinGameScreen.cpp ..\..\src\client\gui\screens\OptionsScreen.cpp ..\..\src\client\gui\screens\PauseScreen.cpp ..\..\src\client\gui\screens\ProgressScreen.cpp ..\..\src\client\gui\screens\RenameMPLevelScreen.cpp ..\..\src\client\gui\screens\ScreenChooser.cpp ..\..\src\client\gui\screens\SelectWorldScreen.cpp ..\..\src\client\gui\screens\StartMenuScreen.cpp ..\..\src\client\gui\screens\touch\TouchIngameBlockSelectionScreen.cpp ..\..\src\client\gui\screens\touch\TouchJoinGameScreen.cpp ..\..\src\client\gui\screens\touch\TouchSelectWorldScreen.cpp ..\..\src\client\gui\screens\touch\TouchStartMenuScreen.cpp ..\..\src\client\Minecraft.cpp ..\..\src\client\model\ChickenModel.cpp ..\..\src\client\model\CowModel.cpp ..\..\src\client\model\geom\Cube.cpp ..\..\src\client\model\geom\ModelPart.cpp ..\..\src\client\model\geom\Polygon.cpp ..\..\src\client\model\HumanoidModel.cpp ..\..\src\client\model\PigModel.cpp ..\..\src\client\model\QuadrupedModel.cpp ..\..\src\client\Options.cpp ..\..\src\client\particle\Particle.cpp ..\..\src\client\particle\ParticleEngine.cpp ..\..\src\client\player\input\KeyboardInput.cpp ..\..\src\client\player\input\touchscreen\TouchscreenInput.cpp ..\..\src\client\player\LocalPlayer.cpp ..\..\src\client\renderer\Chunk.cpp ..\..\src\client\renderer\culling\Frustum.cpp ..\..\src\client\renderer\entity\ChickenRenderer.cpp ..\..\src\client\renderer\entity\EntityRenderDispatcher.cpp ..\..\src\client\renderer\entity\EntityRenderer.cpp ..\..\src\client\renderer\entity\HumanoidMobRenderer.cpp ..\..\src\client\renderer\entity\ItemRenderer.cpp ..\..\src\client\renderer\entity\MobRenderer.cpp ..\..\src\client\renderer\entity\TntRenderer.cpp ..\..\src\client\renderer\entity\TripodCameraRenderer.cpp ..\..\src\client\renderer\GameRenderer.cpp ..\..\src\client\renderer\gles.cpp ..\..\src\client\renderer\ItemInHandRenderer.cpp ..\..\src\client\renderer\LevelRenderer.cpp ..\..\src\client\renderer\ptexture\DynamicTexture.cpp ..\..\src\client\renderer\RenderChunk.cpp ..\..\src\client\renderer\RenderList.cpp ..\..\src\client\renderer\Tesselator.cpp ..\..\src\client\renderer\Textures.cpp ..\..\src\client\renderer\TileRenderer.cpp ..\..\src\main.cpp ..\..\src\network\ClientSideNetworkHandler.cpp ..\..\src\network\ServerSideNetworkHandler.cpp ..\..\src\NinecraftApp.cpp ..\..\src\util\PerfRenderer.cpp ..\..\src\world\level\tile\SandTile.cpp
+         AppPlatform_win32.cpp
+         CreativeMode.cpp
+         GameMode.cpp
+         Button.cpp
+         ImageButton.cpp
+         LargeImageButton.cpp
+         RolledSelectionListH.cpp
+         RolledSelectionListV.cpp
+         ScrolledSelectionList.cpp
+         SmallButton.cpp
+         Font.cpp
+         Gui.cpp
+         GuiComponent.cpp
+         Screen.cpp
+         ChatScreen.cpp
+         ConfirmScreen.cpp
+         DeathScreen.cpp
+         IngameBlockSelectionScreen.cpp
+         JoinGameScreen.cpp
+         OptionsScreen.cpp
+         PauseScreen.cpp
+     1>..\..\src\client\gui\Gui.cpp(538): error C3861: 'drawArrayVT': identifier not found
+     1>..\..\src\client\gui\Gui.cpp(559): error C3861: 'drawArrayVT': identifier not found
+     1>..\..\src\client\gui\Gui.cpp(564): error C3861: 'drawArrayVT': identifier not found
+         ProgressScreen.cpp
+         RenameMPLevelScreen.cpp
+         ScreenChooser.cpp
+         SelectWorldScreen.cpp
+         StartMenuScreen.cpp
+         TouchIngameBlockSelectionScreen.cpp
+         TouchJoinGameScreen.cpp
+         TouchSelectWorldScreen.cpp
+         TouchStartMenuScreen.cpp
+         Minecraft.cpp
+         ChickenModel.cpp
+         CowModel.cpp
+         Cube.cpp
+         ModelPart.cpp
+         Polygon.cpp
+         HumanoidModel.cpp
+         PigModel.cpp
+         QuadrupedModel.cpp
+         Options.cpp
+         Particle.cpp
+         ParticleEngine.cpp
+         KeyboardInput.cpp
+         TouchscreenInput.cpp
+         LocalPlayer.cpp
+         Chunk.cpp
+         Frustum.cpp
+         ChickenRenderer.cpp
+         EntityRenderDispatcher.cpp
+         EntityRenderer.cpp
+         HumanoidMobRenderer.cpp
+         ItemRenderer.cpp
+         MobRenderer.cpp
+         TntRenderer.cpp
+         TripodCameraRenderer.cpp
+         GameRenderer.cpp
+         gles.cpp
+         ItemInHandRenderer.cpp
+         LevelRenderer.cpp
+         DynamicTexture.cpp
+         RenderChunk.cpp
+         RenderList.cpp
+         Tesselator.cpp
+         Textures.cpp
+         TileRenderer.cpp
+         main.cpp
+         ClientSideNetworkHandler.cpp
+         ServerSideNetworkHandler.cpp
+         NinecraftApp.cpp
+     1>..\..\src\client\renderer\ItemInHandRenderer.cpp(222): error C3861: 'drawArrayVT_NoState': identifier not found
+         PerfRenderer.cpp
+         SandTile.cpp
+     1>..\..\src\world\level\tile\SandTile.cpp(22): error C2661: 'FallingTile::FallingTile' : no overloaded function takes 5 arguments
+     1>Done Building Project "C:\Users\Юра\Downloads\source_code0.6.2\project\win32_gl\MinecraftWin32_GL.vcxproj" (Build target(s)) -- FAILED.
+
+Build FAILED.
+
+Time Elapsed 00:01:12.41
